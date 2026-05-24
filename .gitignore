@@ -5,11 +5,11 @@
 /Locating Login Page URL.md
 
 # Keep the active Agent code, ignore the separate RAG repo copy
-/QA-Agent/RAG/
+/ai-agent-service/RAG/
 
 # Local secrets
-/project-sky/sky-take-out/sky-server/src/main/resources/application-dev.yml
-/mp-weixin/project.private.config.json
+/catering-platform/smart-catering-backend/sky-server/src/main/resources/application-dev.yml
+/wechat-miniapp/project.private.config.json
 
 # Java build output
 target/
@@ -51,19 +51,19 @@ chat_history/
 *.sw?
 
 # nginx/runtime output
-/nginx-1.20.2/*
-!/nginx-1.20.2/html/
-/nginx-1.20.2/html/*
-!/nginx-1.20.2/html/sky/
-!/nginx-1.20.2/html/sky/**
-/nginx-1.20.2/html/sky/**/*.map
-/nginx-1.20.2/logs/
-/nginx-1.20.2/temp/
-/nginx-1.20.2/client_body_temp/
-/nginx-1.20.2/fastcgi_temp/
-/nginx-1.20.2/proxy_temp/
-/nginx-1.20.2/scgi_temp/
-/nginx-1.20.2/uwsgi_temp/
+/admin-portal-nginx/*
+!/admin-portal-nginx/html/
+/admin-portal-nginx/html/*
+!/admin-portal-nginx/html/sky/
+!/admin-portal-nginx/html/sky/**
+/admin-portal-nginx/html/sky/**/*.map
+/admin-portal-nginx/logs/
+/admin-portal-nginx/temp/
+/admin-portal-nginx/client_body_temp/
+/admin-portal-nginx/fastcgi_temp/
+/admin-portal-nginx/proxy_temp/
+/admin-portal-nginx/scgi_temp/
+/admin-portal-nginx/uwsgi_temp/
 
 # Archives and binaries
 *.zip
