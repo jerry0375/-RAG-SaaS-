@@ -1,0 +1,53 @@
+<view class="chat-page">
+  <view class="assistant-header">
+    <image class="assistant-logo" src="../../static/logo_ruiji.png" mode="aspectFill"></image>
+    <view class="assistant-copy">
+      <view class="assistant-title">苍穹点餐助理</view>
+      <view class="assistant-subtitle">问我推荐菜、口味搭配和下单建议</view>
+    </view>
+  </view>
+
+  <scroll-view class="chat-list" scroll-y="true" scroll-into-view="{{scrollTo}}" scroll-with-animation="true">
+    <block wx:for="{{messages}}" wx:key="id">
+      <view id="{{item.id}}" class="message-row {{item.role === 'user' ? 'row-user' : 'row-ai'}}">
+        <block wx:if="{{item.role === 'ai'}}">
+          <image class="avatar avatar-ai" src="../../static/logo.png" mode="aspectFill"></image>
+        </block>
+
+        <view class="message-bubble {{item.role === 'user' ? 'bubble-user' : 'bubble-ai'}}">
+          <text selectable="true">{{item.content}}</text>
+          <text wx:if="{{item.role === 'ai' && item.loading}}" class="typing">正在思考</text>
+        </view>
+
+        <block wx:if="{{item.role === 'user'}}">
+          <view class="avatar avatar-user">我</view>
+        </block>
+      </view>
+    </block>
+
+    <view wx:if="{{streamStatus}}" class="stream-status">{{streamStatus}}</view>
+    <view id="scroll-bottom" class="scroll-bottom"></view>
+  </scroll-view>
+
+  <view class="quick-prompts" wx:if="{{!isGenerating}}">
+    <block wx:for="{{quickPrompts}}" wx:key="*this">
+      <view class="quick-prompt" data-text="{{item}}" bindtap="sendQuickPrompt">{{item}}</view>
+    </block>
+  </view>
+
+  <view class="chat-input-area">
+    <input
+      class="chat-input"
+      value="{{inputValue}}"
+      placeholder="请问有什么拿手菜推荐？"
+      confirm-type="send"
+      bindinput="onInput"
+      bindconfirm="sendMessage"
+      disabled="{{isGenerating}}"
+      maxlength="200"
+    />
+    <button class="send-btn {{isGenerating ? 'btn-disabled' : ''}}" bindtap="sendMessage" disabled="{{isGenerating}}">
+      发送
+    </button>
+  </view>
+</view>

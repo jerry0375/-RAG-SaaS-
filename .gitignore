@@ -1,0 +1,80 @@
+# Course/reference material
+/15. 前端Web实战(Vue工程化+ElementPlus)/
+/sky/
+/vue/
+/Locating Login Page URL.md
+
+# Keep the active Agent code, ignore the separate RAG repo copy
+/QA-Agent/RAG/
+
+# Local secrets
+/project-sky/sky-take-out/sky-server/src/main/resources/application-dev.yml
+/mp-weixin/project.private.config.json
+
+# Java build output
+target/
+build/
+out/
+*.class
+
+# Node/mini-program dependencies and builds
+node_modules/
+node-modules/
+dist/
+dist-ssr/
+coverage/
+.vite/
+
+# Python/runtime generated files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.map
+logs/
+chroma_db/
+**/chroma_db/
+chat_history/
+**/chat_history/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# nginx/runtime output
+/nginx-1.20.2/*
+!/nginx-1.20.2/html/
+/nginx-1.20.2/html/*
+!/nginx-1.20.2/html/sky/
+!/nginx-1.20.2/html/sky/**
+/nginx-1.20.2/html/sky/**/*.map
+/nginx-1.20.2/logs/
+/nginx-1.20.2/temp/
+/nginx-1.20.2/client_body_temp/
+/nginx-1.20.2/fastcgi_temp/
+/nginx-1.20.2/proxy_temp/
+/nginx-1.20.2/scgi_temp/
+/nginx-1.20.2/uwsgi_temp/
+
+# Archives and binaries
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.exe
+*.msi
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

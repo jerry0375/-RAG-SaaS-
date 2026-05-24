@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+langchain-chroma
+langchain-text-splitters
+langgraph
+streamlit
+pyyaml
+dashscope
+pypdf
+fastapi
+uvicorn
